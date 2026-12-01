@@ -30,7 +30,7 @@ C++" workload of the Visual Studio Build Tools when it asks.
 ## 2. Clone and build
 
 ```bash
-git clone git@github.com:parawanderer/window-ml-hub.git
+git clone git@github.com:wanderdev0/window-ml-hub.git
 cd window-ml-hub
 cargo test --workspace
 ```
@@ -66,7 +66,7 @@ the new clippy reports there.
 
 ## Working with window-ml
 
-The specs this server implements live in [window-ml](https://github.com/parawanderer/window-ml) (`docs/spec/`). A
+The specs this server implements live in [window-ml](https://github.com/wanderdev0/window-ml) (`docs/spec/`). A
 change to the session contract is a pull request there, not here. For the probe in `tools/mv3-ws-probe` you need
 Node 20 or later and any Chromium build; see the header of the script.
 

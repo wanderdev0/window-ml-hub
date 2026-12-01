@@ -4,7 +4,7 @@ In order. Each step lands as its own PR with CI green. Design questions are answ
 `docs/spec/RUNTIME_HUB.md` and recorded there; this file tracks the build.
 
 1. **The session contract.** Done: window-ml `src/session-host.ts` and `docs/spec/SESSION_CONTRACT.md`
-   ([#108](https://github.com/parawanderer/window-ml/pull/108)).
+   ([#108](https://github.com/wanderdev0/window-ml/pull/108)).
 2. **MV3 lifetime.** Done: the connector's websocket can live in the service worker
    ([finding](findings/mv3-websocket-lifetime.md)).
 3. **Framing.** Done: `crates/frame`.

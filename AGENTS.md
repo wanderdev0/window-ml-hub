@@ -4,8 +4,8 @@ The Rust relay server for window.ml's runtime hub. What it is and how it relates
 
 ## Start from window-ml
 
-This repository is one part of [window-ml](https://github.com/parawanderer/window-ml), and **window-ml's
-[AGENTS.md](https://github.com/parawanderer/window-ml/blob/main/AGENTS.md) holds the rules that apply to both**:
+This repository is one part of [window-ml](https://github.com/wanderdev0/window-ml), and **window-ml's
+[AGENTS.md](https://github.com/wanderdev0/window-ml/blob/main/AGENTS.md) holds the rules that apply to both**:
 working on a branch and through a PR with CI, running several sessions each in its own clone, keeping working rules
 apart from implementation notes, and the security stance the hub inherits. If you have a window-ml checkout beside this one (`../window-ml`), read it there.
 
@@ -13,8 +13,8 @@ apart from implementation notes, and the security stance the hub inherits. If yo
 of this codebase. A note that would be true of window-ml as well belongs in window-ml's AGENTS.md, not here. The
 design itself stays in window-ml's `docs/spec/`; do not copy it here, link to it.
 
-Read before changing the relay: [`RUNTIME_HUB.md`](https://github.com/parawanderer/window-ml/blob/main/docs/spec/RUNTIME_HUB.md)
-(security first) and [`SESSION_CONTRACT.md`](https://github.com/parawanderer/window-ml/blob/main/docs/spec/SESSION_CONTRACT.md).
+Read before changing the relay: [`RUNTIME_HUB.md`](https://github.com/wanderdev0/window-ml/blob/main/docs/spec/RUNTIME_HUB.md)
+(security first) and [`SESSION_CONTRACT.md`](https://github.com/wanderdev0/window-ml/blob/main/docs/spec/SESSION_CONTRACT.md).
 
 ## Invariants of the hub (do not regress these)
 

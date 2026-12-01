@@ -10,9 +10,9 @@ stream (`src/proto/chat.proto.pin.json`); every schema here follows the same pat
 | Schema | Owner (the encoder) | Read by | Status |
 | --- | --- | --- | --- |
 | **Envelope** and the hub's own control messages (hello, subscribe, backfill, errors) | this repository, `proto/wmlhub/v1/hub.proto` ([PROTOCOL.md](PROTOCOL.md)) | window-ml's hub connector and hub client | draft, version 1 |
-| **Session payloads**: `SessionHost` shapes and `MlDebugEvent` | window-ml, `src/session-host.ts`, `src/contract.ts` | clients only | JSON inside the ciphertext for contract version 1 ([`SESSION_CONTRACT.md` §On the wire](https://github.com/parawanderer/window-ml/blob/main/docs/spec/SESSION_CONTRACT.md)) |
-| **BoxFrame**: the box's `/api/events` stream | parawanderer/ollama `slop`, `api/events.proto` (package `slop.events.v1`), kept true by a lockstep test beside `api/types.go` | window-ml's resource panel, this repository's box connector | **vendored** at `proto/vendor/ollama/api/events.proto`, pinned |
-| **Chat stream** | parawanderer/ollama `slop`, `middleware/chat.proto` | window-ml | exists and pinned |
+| **Session payloads**: `SessionHost` shapes and `MlDebugEvent` | window-ml, `src/session-host.ts`, `src/contract.ts` | clients only | JSON inside the ciphertext for contract version 1 ([`SESSION_CONTRACT.md` §On the wire](https://github.com/wanderdev0/window-ml/blob/main/docs/spec/SESSION_CONTRACT.md)) |
+| **BoxFrame**: the box's `/api/events` stream | wanderdev0/ollama `slop`, `api/events.proto` (package `slop.events.v1`), kept true by a lockstep test beside `api/types.go` | window-ml's resource panel, this repository's box connector | **vendored** at `proto/vendor/ollama/api/events.proto`, pinned |
+| **Chat stream** | wanderdev0/ollama `slop`, `middleware/chat.proto` | window-ml | exists and pinned |
 
 **Checking pins**: `tools/check-pins.sh` compares every vendored file's git blob id with its `.pin.json` (CI runs it);
 `tools/check-pins.sh --upstream` also asks GitHub whether upstream has moved on.
