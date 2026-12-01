@@ -1,6 +1,6 @@
 {
   "_": "Where this schema comes from, as a checkable fact. The definition lives beside its encoder in the ollama fork; this is a vendored copy, pinned by git blob id so CI can prove offline that it is byte for byte the file at that commit. Never edit events.proto: replace it wholesale from the fork, update commit and blob, and CI checks the rest. See docs/SCHEMAS.md.",
-  "repo": "parawanderer/ollama",
+  "repo": "wanderdev0/ollama",
   "branch": "slop",
   "path": "api/events.proto",
   "commit": "10b026a3eff8c57bb86b5445a4a0d08fcd891782",

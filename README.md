@@ -1,6 +1,6 @@
 # window-ml-hub
 
-The relay server for [window.ml](https://github.com/parawanderer/window-ml)'s runtime hub. It lets you watch and
+The relay server for [window.ml](https://github.com/wanderdev0/window-ml)'s runtime hub. It lets you watch and
 drive agents running in your browser from somewhere else: a phone, another machine, and later another agent.
 
 **Status: early.** The design is agreed ([`RUNTIME_HUB.md`][hub-spec]); this repository has its framing layer and its
@@ -49,7 +49,7 @@ The design documents stay in window-ml, beside the code that implements most of 
 
 - [`docs/spec/RUNTIME_HUB.md`][hub-spec]: the hub, security first.
 - [`docs/spec/SESSION_CONTRACT.md`][contract-spec]: what a runtime offers a client (`SessionHost`).
-- [`docs/spec/CHAT_PAGE.md`](https://github.com/parawanderer/window-ml/blob/main/docs/spec/CHAT_PAGE.md): the client.
+- [`docs/spec/CHAT_PAGE.md`](https://github.com/wanderdev0/window-ml/blob/main/docs/spec/CHAT_PAGE.md): the client.
 
 Which repository owns which wire schema, and how the others pin it: [`docs/SCHEMAS.md`](docs/SCHEMAS.md).
 
@@ -113,5 +113,5 @@ that offered its own keys instead ([docs/design/pairing.md](docs/design/pairing.
 
 MIT
 
-[hub-spec]: https://github.com/parawanderer/window-ml/blob/main/docs/spec/RUNTIME_HUB.md
-[contract-spec]: https://github.com/parawanderer/window-ml/blob/main/docs/spec/SESSION_CONTRACT.md
+[hub-spec]: https://github.com/wanderdev0/window-ml/blob/main/docs/spec/RUNTIME_HUB.md
+[contract-spec]: https://github.com/wanderdev0/window-ml/blob/main/docs/spec/SESSION_CONTRACT.md

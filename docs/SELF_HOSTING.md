@@ -29,7 +29,7 @@ hub (no `https://`, no port). A mismatch shows up as logins refused with "hello 
 ## 2. Configure
 
 ```bash
-git clone https://github.com/parawanderer/window-ml-hub.git
+git clone https://github.com/wanderdev0/window-ml-hub.git
 cd window-ml-hub
 cp .env.example .env
 ```
